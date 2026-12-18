@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yunhaer.com/seller-margin-calc/sitemap.xml
